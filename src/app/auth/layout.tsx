@@ -24,7 +24,7 @@ export default async function AuthLayout({
   }
 
   return (
-    <div className="min-h-screen"> {/* FIX: Added opening div to replace the stray closing </div> in your snippet */}
+    <div className="flex-1 flex flex-col bg-transparent">
         {children}
     </div> 
   );
